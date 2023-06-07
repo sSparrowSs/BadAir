@@ -38,4 +38,8 @@ sysinfo.txt
 .Уничтожает
 Значок?
 ehthumbs.db
+<<<<<<< HEAD
 Thumbs.db
+=======
+Thumbs.db
+>>>>>>> 41cfa44f0cbcd7d1b03ada64f8c967a8d20dd9c5
