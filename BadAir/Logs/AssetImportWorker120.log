@@ -1,0 +1,240 @@
+Using pre-set license
+Built from '2021.3/release' branch; Version is '2021.3.17f1 (3e8111cac19d) revision 4096273'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit CoreSingleLanguage' Language: 'ru' Physical Memory: 8137 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+D:\Unity\2021.3.17f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker120
+-projectPath
+D:/unity files/BadAir/BadAir
+-logFile
+Logs/AssetImportWorker120.log
+-srvPort
+50508
+Successfully changed project path to: D:/unity files/BadAir/BadAir
+D:/unity files/BadAir/BadAir
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [18656] Host "[IP] 26.32.214.163 [Port] 0 [Flags] 2 [Guid] 3263418484 [EditorId] 3263418484 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-L7NOCNB) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [18656] Host "[IP] 26.32.214.163 [Port] 0 [Flags] 2 [Guid] 3263418484 [EditorId] 3263418484 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-L7NOCNB) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+mdb reader table full -> cleaning up stale readers. Current readers:
+    pid     thread     txnid
+      8724 648 -
+     14828 3814 -
+      3412 226c -
+     13392 30f8 -
+      1776 322c -
+     11032 1e4 -
+      5948 15e4 -
+     11320 db4 -
+     14284 2e8c -
+     14976 3a84 -
+     14512 3934 -
+      7904 3258 -
+      9716 2348 -
+     14792 39f8 -
+     15768 3d9c -
+     15672 282c -
+     10036 460 -
+      1592 9cc -
+     12152 3798 -
+      7920 2900 -
+     11116 3c0c -
+     13272 399c -
+     16308 3ea8 -
+     15488 3fc0 -
+      9836 397c -
+     15232 3c4c -
+      7368 2534 -
+      6980 2c18 -
+      6940 26b0 -
+     14784 2920 -
+      7792 1f28 -
+     15960 3e68 -
+     14924 3c70 -
+     13776 1de4 -
+     15412 3f98 -
+      5736 1e20 -
+      9088 25dc -
+      9832 758 7290
+     16368 3f9c -
+     15380 3fe4 -
+     15020 3ab0 -
+     15392 3be8 -
+     13364 cbc -
+     14532 2e28 -
+      4756 3ac0 -
+      9488 16ac -
+     16132 3f08 -
+     13836 150 -
+      5636 3588 -
+     10108 39f0 -
+     12260 3e28 -
+      9888 22d0 -
+      8764 3574 -
+      8132 2ee0 -
+      2924 3b08 -
+     15452 270c -
+      5544 990 -
+      9712 382c -
+      8724 29fc -
+      8724 828 -
+     16812 3040 -
+      8724 3444 -
+      1976 1e24 -
+      2888 3e34 -
+     14444 6c4 -
+     16564 1608 -
+     16588 2e50 -
+     16612 40fc 8308
+      3208 439c -
+     14876 3b84 -
+     14204 1da4 -
+     17132 4320 -
+      9340 3c30 -
+     16420 2f64 -
+      9816 1e88 -
+      7044 37c8 -
+      2008 4298 -
+     13780 4078 -
+     14736 3e78 -
+     14904 1f10 -
+     17388 37b0 -
+     13892 4350 -
+      8412 3cb0 -
+      5888 3f64 -
+      9124 3d00 -
+     13732 3cc8 -
+     10940 b64 -
+     15168 dc -
+     11632 43a8 -
+     13268 4358 -
+     14948 1d08 -
+     13848 195c -
+     15260 371c -
+     16348 3794 -
+      9092 c84 -
+     11068 40b8 -
+     17296 2f00 -
+     15732 15ec -
+      7540 4104 -
+     15860 417c -
+     16312 3758 -
+      5496 4470 -
+     19276 4b50 -
+     19324 4b80 -
+     19292 4b60 -
+     19256 4b3c -
+     19308 4b70 8350
+     18136 47ac -
+     18376 47cc -
+     18424 47fc -
+     18408 47ec -
+     18392 47dc -
+     18816 3664 -
+      4584 45ec -
+     14372 4088 -
+     18492 4b10 -
+     16784 dac -
+     20144 4f44 -
+      7256 3d10 -
+     20240 4884 -
+     11928 4f20 -
+     10448 4eec -
+     15196 1dbc -
+     18236 4618 -
+     13860 48a0 -
+     17848 45f8 -
+Cleaned out 113 stale readers
+Refreshing native plugins compatible for Editor in 414.94 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2021.3.17f1 (3e8111cac19d)
+[Subsystems] Discovering subsystems at path D:/Unity/2021.3.17f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/unity files/BadAir/BadAir/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.0]
+    Renderer: NVIDIA GeForce GT 710 (ID=0x128b)
+    Vendor:   NVIDIA
+    VRAM:     984 MB
+    Driver:   27.21.14.6172
+Initialize mono
+Mono path[0] = 'D:/Unity/2021.3.17f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Unity/2021.3.17f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Unity/2021.3.17f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56720
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Unity/2021.3.17f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: D:/Unity/2021.3.17f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.010086 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 5800 ms
+Refreshing native plugins compatible for Editor in 440.54 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  8.371 seconds
+Domain Reload Profiling:
+	ReloadAssembly (8372ms)
+		BeginReloadAssembly (381ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (1ms)
+		EndReloadAssembly (7657ms)
+			LoadAssemblies (383ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (280ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (54ms)
+			SetupLoadedEditorAssemblies (7232ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (5911ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (441ms)
+				BeforeProcessingInitializeOnLoad (31ms)
+				ProcessInitializeOnLoadAttributes (554ms)
+				ProcessInitializeOnLoadMethodAttributes (290ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (3ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.027499 seconds.
