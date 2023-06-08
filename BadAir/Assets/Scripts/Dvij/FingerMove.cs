@@ -2,12 +2,12 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class FingerMove : MonoBehaviour
 {
 
     private Vector3 _dragOffset;
+
 
     private void OnMouseDown()
     {
@@ -33,9 +33,10 @@ public class FingerMove : MonoBehaviour
         return _mousPosition;
     }
     void Update()
-    {
+    {     
         if (transform.position.x > 1.88f) transform.position = new Vector2(1.88f, transform.position.y);
         else
         if (transform.position.x < -1.88f) transform.position = new Vector2(-1.88f, transform.position.y);
     }
+
 }
