@@ -10,6 +10,7 @@ TagManager:
   - Bullet
   - WBullet
   - PlayerHp
+  - DeleteClouds
   layers:
   - Default
   - TransparentFX
