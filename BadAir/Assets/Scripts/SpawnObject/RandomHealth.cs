@@ -9,7 +9,7 @@ public class RandomHealth : MonoBehaviour
     float RandX;
     Vector3 whereToSpawn;
     [SerializeField]
-    public static float spawnRate = 30f;
+    public static float spawnRate = 40f;
     float nextSpawn = 30f;
 
 

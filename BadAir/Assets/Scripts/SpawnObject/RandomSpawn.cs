@@ -65,7 +65,12 @@ public class RandomSpawn : MonoBehaviour
 
             if (EnemyCount.enemys >= 1800)
             {
-                spawnRate = 0.1f;
+                spawnRate = 0.3f;
+            }
+
+            if (EnemyCount.enemys >= 2000)
+            {
+                spawnRate = 0.2f;
             }
         }
     }

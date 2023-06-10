@@ -70,11 +70,11 @@ public class HealthSystem : MonoBehaviour
 
         if (other.gameObject.tag == "ShieldTag")
         {
-            shield += 1;
             if (shield == 1)
             {
+                
                 shield = 1;
-            }
+            } else shield += 1;
             Destroy(other.gameObject);
         }
     }
