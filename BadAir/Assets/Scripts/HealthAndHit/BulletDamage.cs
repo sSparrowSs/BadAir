@@ -6,17 +6,18 @@ using UnityEngine.AdaptivePerformance;
 public class BulletDamage : MonoBehaviour
 {
     public int collisionDamage = 20;
-    public string collisionTag;
+    public LayerMask whatIsSolid;
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.tag == collisionTag) 
+        if (collision.gameObject.tag == "Enemy" )
         {
             EnemyHp health = collision.gameObject.GetComponent<EnemyHp>();
             health.TakeHit(collisionDamage);
             Destroy(gameObject);
         }
     }
+
     private void OnTriggerEnter2D(Collider2D collision)
 
     {

@@ -4,20 +4,37 @@ using UnityEngine;
 
 public class HealthSystem : MonoBehaviour
 {
-    public static int health;
-    public GameObject Heart1, Heart2, Heart3;
-
+    public static int health, shield, AirHealth;
+    public GameObject Heart1, Heart2, Heart3, Shield;
     void Start()
     {
+        AirHealth = 1;
+        health = 3;
         Heart1.SetActive(true);
         Heart2.SetActive(true);
         Heart3.SetActive(true);
-        health = 3;
+        shield = 0;
+        Shield.SetActive(false);
     }
 
     void Update()
     {
-        switch(health)
+        switch (shield)
+        {
+            case -1:
+                AirHealth = 0;
+                break;
+            case 0:
+                Shield.SetActive(false);
+                AirHealth = 1;
+                break;
+            case 1:
+                Shield.SetActive(true);
+                AirHealth = 2;
+                break;
+        }
+
+        switch (health)
         {
             case 3:
                 Heart1.SetActive(true);
@@ -39,7 +56,26 @@ public class HealthSystem : MonoBehaviour
                 Heart2.SetActive(false);
                 Heart3.SetActive(false);
                 break;
+        } 
+    }
+    private void OnCollisionEnter2D(Collision2D other) {
+        if (other.gameObject.tag == "HealthSystem") {
+            health += 1;
+            if (health > 3)
+            {
+                health = 3;
+            }
+            Destroy(other.gameObject);
+        }
 
+        if (other.gameObject.tag == "ShieldTag")
+        {
+            shield += 1;
+            if (shield == 1)
+            {
+                shield = 1;
+            }
+            Destroy(other.gameObject);
         }
     }
 }

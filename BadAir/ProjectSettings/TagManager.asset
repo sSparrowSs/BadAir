@@ -11,6 +11,9 @@ TagManager:
   - WBullet
   - PlayerHp
   - DeleteClouds
+  - HealthSystem
+  - Shield
+  - ShieldTag
   layers:
   - Default
   - TransparentFX

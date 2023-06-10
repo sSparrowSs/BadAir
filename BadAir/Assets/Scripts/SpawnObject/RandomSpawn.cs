@@ -23,52 +23,47 @@ public class RandomSpawn : MonoBehaviour
             whereToSpawn = new Vector3(RandX, transform.position.y, transform.position.x);
             Instantiate(obj, whereToSpawn, Quaternion.identity);
 
-            if (EnemyCount.enemys == 0)
-            {
-                spawnRate = 1.5f;
-            }
-
-            if (EnemyCount.enemys >= 300)
+            if (EnemyCount.enemys >= 150)
             {
                 spawnRate = 1.4f;
             }
 
-            if (EnemyCount.enemys >= 1200)
+            if (EnemyCount.enemys >= 400)
             {
                 spawnRate = 0.8f;
             }
 
-            if (EnemyCount.enemys >= 2400)
+            if (EnemyCount.enemys >= 600)
             {
                 spawnRate = 0.7f;               
             }
 
-            if (EnemyCount.enemys >= 3600)
+            if (EnemyCount.enemys >= 800)
             {
                 spawnRate = 0.6f;
             }
 
-            if (EnemyCount.enemys >= 4800)
+            if (EnemyCount.enemys >= 1000)
             {
                 spawnRate = 0.55f;
             }
 
-            if (EnemyCount.enemys >= 5000)
+            if (EnemyCount.enemys >= 1200)
             {
                 spawnRate = 0.5f;
             }
 
-            if (EnemyCount.enemys >= 6200)
+            if (EnemyCount.enemys >= 1400)
             {
                 spawnRate = 0.45f;
             }
 
-            if (EnemyCount.enemys >= 7400)
+            if (EnemyCount.enemys >= 1600)
             {
                 spawnRate = 0.4f;
             }
 
-            if (EnemyCount.enemys >= 8600)
+            if (EnemyCount.enemys >= 1800)
             {
                 spawnRate = 0.1f;
             }

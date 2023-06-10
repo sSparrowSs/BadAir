@@ -39,4 +39,14 @@ public class FingerMove : MonoBehaviour
         if (transform.position.x < -1.88f) transform.position = new Vector2(-1.88f, transform.position.y);
     }
 
+    private void OnCollisionEnter2D(Collision2D col)
+    {
+        if (col.gameObject.tag == "Enemy")
+        { if (HealthSystem.AirHealth == 0)
+            {
+                Destroy(gameObject);
+            }
+        }
+    }
+
 }

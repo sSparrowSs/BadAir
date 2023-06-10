@@ -9,8 +9,6 @@ public class EnemyHp : MonoBehaviour
     public int maxHealth;
     //private bool provarka = false;
     
-
-
     public void TakeHit(int damage)
     {
         health -= damage;

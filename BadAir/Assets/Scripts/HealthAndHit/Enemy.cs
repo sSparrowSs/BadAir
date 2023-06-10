@@ -9,6 +9,16 @@ public class Enemy : MonoBehaviour
         if (collision.CompareTag("PlayerHp"))
         {
             HealthSystem.health -= 1;
+            Destroy(gameObject);
+        }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.tag == "Player")
+        {
+            HealthSystem.shield -= 1;
+            Destroy(gameObject);
         }
     }
 }

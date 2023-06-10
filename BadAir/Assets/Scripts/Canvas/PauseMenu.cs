@@ -13,7 +13,15 @@ public class PauseMenu : MonoBehaviour
 
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.Escape))
+
+        if (HealthSystem.AirHealth == 0)
+        {
+            panel.SetActive(true);
+            Time.timeScale = 0;
+            PauseGame = true;
+        }
+
+        if (Input.GetKeyDown(KeyCode.Escape))
         {
             if (PauseGame)
             {
@@ -52,27 +60,9 @@ public class PauseMenu : MonoBehaviour
         EnemyCount.enemys = 0;
     }
 
-    private void OnCollisionEnter2D(Collision2D col)
-    {
-        if (col.gameObject.tag == "Enemy")
-        {
-            panel.SetActive(true);
-            Time.timeScale = 0;
-            PauseGame = true;
-            Destroy(gameObject);
-        }        
-    }
-
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (GameObject.Find("DeleteEnemy") == null)
-        {
-            panel.SetActive(true);
-            Time.timeScale = 0;
-            PauseGame = true;
-            Destroy(gameObject);
-        }
-        if (HealthSystem.health == 0)
         {
             panel.SetActive(true);
             Time.timeScale = 0;
