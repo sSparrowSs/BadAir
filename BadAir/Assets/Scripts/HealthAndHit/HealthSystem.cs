@@ -23,6 +23,8 @@ public class HealthSystem : MonoBehaviour
         {
             case -1:
                 AirHealth = 0;
+                GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
+                Destroy(playerObject);
                 break;
             case 0:
                 Shield.SetActive(false);

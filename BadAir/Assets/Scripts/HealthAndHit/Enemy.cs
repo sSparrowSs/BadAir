@@ -18,7 +18,11 @@ public class Enemy : MonoBehaviour
         if (collision.gameObject.tag == "Player")
         {
             HealthSystem.shield -= 1;
-            Destroy(gameObject);
+            if (HealthSystem.shield == 1)
+            {
+                HealthSystem.shield -= 1;
+                Destroy(gameObject);
+            }
         }
     }
 }
