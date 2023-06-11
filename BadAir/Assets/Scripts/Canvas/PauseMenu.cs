@@ -17,8 +17,16 @@ public class PauseMenu : MonoBehaviour
         if (HealthSystem.AirHealth == 0)
         {
             panel.SetActive(true);
+            Time.timeScale = 0f;
+            PauseGame = true;
+            Destroy(gameObject);
+        }
+        if (HealthSystem.health == 0)
+        {
+            panel.SetActive(true);
             Time.timeScale = 0;
             PauseGame = true;
+            Destroy(gameObject);
         }
 
         if (Input.GetKeyDown(KeyCode.Escape))

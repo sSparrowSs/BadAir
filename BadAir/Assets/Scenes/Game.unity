@@ -158,7 +158,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pauseGameMenu: {fileID: 1756259384}
-  panel: {fileID: 140873655}
+  panel: {fileID: 0}
 --- !u!114 &80440399
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -483,8 +483,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ab2681c7f1905e46a0b8c5e0a368f89, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  pauseGameMenu: {fileID: 1756259384}
-  panel: {fileID: 140873655}
+  pauseGameMenu: {fileID: 140873655}
+  panel: {fileID: 0}
 --- !u!1001 &157106332
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1217,7 +1217,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 80440398}
+      - m_Target: {fileID: 140873659}
         m_TargetAssemblyTypeName: PauseMenu, Assembly-CSharp
         m_MethodName: RestartLevel
         m_Mode: 1
@@ -2188,7 +2188,7 @@ GameObject:
   - component: {fileID: 687665039}
   - component: {fileID: 687665038}
   - component: {fileID: 687665040}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: HP
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2823,7 +2823,7 @@ GameObject:
   - component: {fileID: 1297486129}
   - component: {fileID: 1297486130}
   m_Layer: 0
-  m_Name: EnemySpawn (4)
+  m_Name: ShieldSpawn
   m_TagString: Untagged
   m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
@@ -2872,7 +2872,7 @@ GameObject:
   - component: {fileID: 1460566695}
   - component: {fileID: 1460566696}
   - component: {fileID: 1460566698}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Enemy
   m_TagString: Enemy
   m_Icon: {fileID: 0}
@@ -3283,9 +3283,9 @@ GameObject:
   - component: {fileID: 1574382612}
   - component: {fileID: 1574382611}
   - component: {fileID: 1574382610}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Canvas
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3644,7 +3644,7 @@ GameObject:
   - component: {fileID: 1691544498}
   - component: {fileID: 1691544499}
   m_Layer: 0
-  m_Name: EnemySpawn (3)
+  m_Name: HealthSpawn
   m_TagString: Untagged
   m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
@@ -3769,7 +3769,7 @@ GameObject:
   - component: {fileID: 1831994027}
   - component: {fileID: 1831994028}
   m_Layer: 0
-  m_Name: EnemySpawn (2)
+  m_Name: CloudsSpawn
   m_TagString: Untagged
   m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
@@ -4208,7 +4208,7 @@ GameObject:
   - component: {fileID: 1997395868}
   - component: {fileID: 1997395867}
   m_Layer: 0
-  m_Name: "\u043E\u043A\u043E\u0448\u043A\u043E \u043C\u0435\u043D\u044E"
+  m_Name: "\u0424\u043E\u043D \u041F\u0430\u0443\u0437\u044B"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4653,7 +4653,7 @@ PrefabInstance:
     - target: {fileID: 7078156921223454229, guid: e540ee06c10d02e44a035b7fe833a336, type: 3}
       propertyPath: panel
       value: 
-      objectReference: {fileID: 140873655}
+      objectReference: {fileID: 0}
     - target: {fileID: 7078156921223454229, guid: e540ee06c10d02e44a035b7fe833a336, type: 3}
       propertyPath: pauseGameMenu
       value: 
@@ -4712,6 +4712,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7997200957901118013, guid: e540ee06c10d02e44a035b7fe833a336, type: 3}
       propertyPath: m_Name
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 7997200957901118013, guid: e540ee06c10d02e44a035b7fe833a336, type: 3}
+      propertyPath: m_TagString
       value: Player
       objectReference: {fileID: 0}
     m_RemovedComponents:

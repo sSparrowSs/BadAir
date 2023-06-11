@@ -7,9 +7,13 @@ public class PlayerDelete : MonoBehaviour
  
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.tag == "Enemy")
+
+        if (HealthSystem.shield == 0 && HealthSystem.AirHealth == 0)
         {
-            Destroy(gameObject);
+            if (collision.gameObject.tag == "Enemy")
+            {
+                Destroy(gameObject);
+            }
         }
     }
 }
