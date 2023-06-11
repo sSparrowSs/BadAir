@@ -12,7 +12,7 @@ public class Scene : MonoBehaviour
 
     void Start()
     {
-         Application.targetFrameRate= 120;
+         Application.targetFrameRate = 60;
     }
 
 }

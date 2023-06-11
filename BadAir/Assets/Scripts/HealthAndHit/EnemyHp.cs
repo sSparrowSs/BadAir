@@ -5,8 +5,8 @@ using UnityEngine;
 
 public class EnemyHp : MonoBehaviour
 {
-    public int health;
-    public int maxHealth;
+    private int health = 3;
+    //public int maxHealth;
     //private bool provarka = false;
     
     public void TakeHit(int damage)
@@ -19,11 +19,13 @@ public class EnemyHp : MonoBehaviour
         }
     }
 
-
-
     private void Update()
     {
         EnemyHpText.Hhealth = health;
-    }
 
+        if (EnemyCount.enemys == 150)
+        {
+            health = 60;
+        }
+    }
 }

@@ -62,19 +62,16 @@ public class HealthSystem : MonoBehaviour
     }
     private void OnCollisionEnter2D(Collision2D other) {
         if (other.gameObject.tag == "HealthSystem") {
-            health += 1;
             if (health > 3)
             {
                 health = 3;
-            }
+            } else health += 1;
             Destroy(other.gameObject);
         }
 
-        if (other.gameObject.tag == "ShieldTag")
-        {
+        if (other.gameObject.tag == "ShieldTag") {
             if (shield == 1)
             {
-                
                 shield = 1;
             } else shield += 1;
             Destroy(other.gameObject);
