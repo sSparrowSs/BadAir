@@ -9,7 +9,7 @@ public class RandomClouds : MonoBehaviour
     float RandY;
     Vector3 whereToSpawn;
     [SerializeField]
-    public static float spawnRate = 1.5f;
+    public static float spawnRate = 2.0f;
     float nextSpawn = 0.0f;
 
 
