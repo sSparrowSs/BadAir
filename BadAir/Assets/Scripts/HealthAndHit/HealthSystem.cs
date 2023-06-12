@@ -28,12 +28,12 @@ public class HealthSystem : MonoBehaviour
                 Destroy(playerObject);
                 break;
             case 0:
-                ShieldPlayer.SetActive(false);
+                //ShieldPlayer.SetActive(false);
                 Shield.SetActive(false);
                 AirHealth = 1;
                 break;
             case 1:
-                ShieldPlayer.SetActive(true);
+                //ShieldPlayer.SetActive(true);
                 Shield.SetActive(true);
                 AirHealth = 2;
                 break;

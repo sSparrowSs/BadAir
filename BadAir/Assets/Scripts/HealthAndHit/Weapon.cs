@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class Weapon : MonoBehaviour
 {
+    private int Atime = 0;
     public Transform shotpos;
     public Transform shotpos1;
     public GameObject Bullet;
@@ -14,10 +15,18 @@ public class Weapon : MonoBehaviour
         time = time + Time.deltaTime;
         if (time >= 0.1)
         {
-            Instantiate(Bullet, shotpos.position, Quaternion.identity);
-            Instantiate(Bullet, shotpos1.position, Quaternion.identity);
-            time = 0;
+            if (Atime > 135)
+            {
+                Instantiate(Bullet, shotpos.position, Quaternion.identity);
+                Instantiate(Bullet, shotpos1.position, Quaternion.identity);
+                time = 0;
+            }
         }
-
     }
+
+    private void Update()
+    {
+        Atime += 1;
+    }
+
 }
