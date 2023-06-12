@@ -15,7 +15,7 @@ public class RandomHealth : MonoBehaviour
 
     void Update()
     {
-        if (Time.time > nextSpawn)
+        if (Time.time > nextSpawn && HealthSystem.health < 3)
         {
             nextSpawn = Time.time + spawnRate;
             RandX = Random.Range(-2.5f, 2.5f);

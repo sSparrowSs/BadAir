@@ -5,7 +5,7 @@ using UnityEngine;
 public class HealthSystem : MonoBehaviour
 {
     public static int health, shield, AirHealth;
-    public GameObject Heart1, Heart2, Heart3, Shield;
+    public GameObject Heart1, Heart2, Heart3, Shield, ShieldPlayer;
     void Start()
     {
         AirHealth = 1;
@@ -15,6 +15,7 @@ public class HealthSystem : MonoBehaviour
         Heart3.SetActive(true);
         shield = 0;
         Shield.SetActive(false);
+        ShieldPlayer.SetActive(false);
     }
 
     void Update()
@@ -27,10 +28,12 @@ public class HealthSystem : MonoBehaviour
                 Destroy(playerObject);
                 break;
             case 0:
+                ShieldPlayer.SetActive(false);
                 Shield.SetActive(false);
                 AirHealth = 1;
                 break;
             case 1:
+                ShieldPlayer.SetActive(true);
                 Shield.SetActive(true);
                 AirHealth = 2;
                 break;
