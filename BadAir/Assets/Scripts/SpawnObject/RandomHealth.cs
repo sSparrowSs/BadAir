@@ -18,7 +18,7 @@ public class RandomHealth : MonoBehaviour
         if (Time.time > nextSpawn && HealthSystem.health < 3)
         {
             nextSpawn = Time.time + spawnRate;
-            RandX = Random.Range(-2.5f, 2.5f);
+            RandX = Random.Range(-2.1f, 2.1f);
             whereToSpawn = new Vector3(RandX, transform.position.y, transform.position.z);
             Instantiate(obj, whereToSpawn, Quaternion.identity);
         }
