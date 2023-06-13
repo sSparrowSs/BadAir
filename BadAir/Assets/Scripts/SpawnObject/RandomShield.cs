@@ -10,8 +10,7 @@ public class RandomShield : MonoBehaviour
     Vector3 whereToSpawn;
     [SerializeField]
     public static float spawnRate = 30f;
-    float nextSpawn = 10f;
-
+    float nextSpawn = 30f;
 
     void Update()
     {

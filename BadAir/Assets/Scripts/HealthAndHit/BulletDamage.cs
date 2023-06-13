@@ -5,7 +5,7 @@ using UnityEngine.AdaptivePerformance;
 
 public class BulletDamage : MonoBehaviour
 {
-    public int collisionDamage = 20;
+    public int collisionDamage = 1;
     public LayerMask whatIsSolid;
 
     private void OnCollisionEnter2D(Collision2D collision)

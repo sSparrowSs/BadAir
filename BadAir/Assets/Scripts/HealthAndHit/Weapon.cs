@@ -7,6 +7,8 @@ public class Weapon : MonoBehaviour
     private int Atime = 0;
     public Transform shotpos;
     public Transform shotpos1;
+    public Transform shotpos2;
+    public Transform shotpos3;
     public GameObject Bullet;
     private float time = 0;
 
@@ -20,6 +22,12 @@ public class Weapon : MonoBehaviour
                 Instantiate(Bullet, shotpos.position, Quaternion.identity);
                 Instantiate(Bullet, shotpos1.position, Quaternion.identity);
                 time = 0;
+                if (HealthSystem.Bullet == 1)
+                {
+                    Instantiate(Bullet, shotpos2.position, Quaternion.identity);
+                    Instantiate(Bullet, shotpos3.position, Quaternion.identity);
+                    time = 0;
+                }
             }
         }
     }

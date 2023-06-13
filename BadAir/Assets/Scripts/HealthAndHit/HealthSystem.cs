@@ -4,10 +4,11 @@ using UnityEngine;
 
 public class HealthSystem : MonoBehaviour
 {
-    public static int health, shield, AirHealth;
+    public static int health, shield, AirHealth, Bullet;
     public GameObject Heart1, Heart2, Heart3, Shield, ShieldPlayer;
     void Start()
     {
+        Bullet = 0;
         AirHealth = 1;
         health = 3;
         Heart1.SetActive(true);
@@ -63,6 +64,7 @@ public class HealthSystem : MonoBehaviour
                 break;
         } 
     }
+
     private void OnCollisionEnter2D(Collision2D other) {
         if (other.gameObject.tag == "HealthSystem") {
             if (health > 3)
@@ -79,5 +81,12 @@ public class HealthSystem : MonoBehaviour
             } else shield += 1;
             Destroy(other.gameObject);
         }
+
+        if (other.gameObject.tag == "BustBullet")
+        {
+            Bullet = 1;
+            Destroy(other.gameObject);
+        }
+
     }
 }

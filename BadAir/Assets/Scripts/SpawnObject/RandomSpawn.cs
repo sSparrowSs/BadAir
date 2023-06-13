@@ -35,45 +35,45 @@ public class RandomSpawn : MonoBehaviour
                 spawnRate = 0.8f;
             }
 
-            if (EnemyCount.enemys > 600 && EnemyCount.enemys < 605)
+            if (EnemyCount.enemys > 800 && EnemyCount.enemys < 805)
             {
                 spawnRate = 0.7f;
             }
 
-            if (EnemyCount.enemys > 800 && EnemyCount.enemys < 805)
+            if (EnemyCount.enemys > 1200 && EnemyCount.enemys < 1205)
             {
                 spawnRate = 0.6f;
             }
 
-            if (EnemyCount.enemys > 1000 && EnemyCount.enemys < 1005)
-            {
-                spawnRate = 0.55f;
-            }
-
-            if (EnemyCount.enemys > 1200 && EnemyCount.enemys < 1205)
+            if (EnemyCount.enemys > 1500 && EnemyCount.enemys < 1505)
             {
                 spawnRate = 0.5f;
             }
 
-            /*if (EnemyCount.enemys > 1400 && EnemyCount.enemys < 1405)
+            if (EnemyCount.enemys > 1800 && EnemyCount.enemys < 1805)
             {
                 spawnRate = 0.4f;
             }
 
-            if (EnemyCount.enemys > 1600 && EnemyCount.enemys < 1605)
+            if (EnemyCount.enemys > 2100 && EnemyCount.enemys < 2105)
+            {
+                spawnRate = 0.35f;
+            }
+
+            if (EnemyCount.enemys > 2400 && EnemyCount.enemys < 2405)
             {
                 spawnRate = 0.3f;
             }
 
-            if (EnemyCount.enemys > 1800 && EnemyCount.enemys < 1805)
+            if (EnemyCount.enemys > 2500 && EnemyCount.enemys < 2505)
             {
-                spawnRate = 0.2f;
+                spawnRate = 0.25f;
             }
 
-            if (EnemyCount.enemys > 2000 && EnemyCount.enemys < 2005)
+            if (EnemyCount.enemys > 2800 && EnemyCount.enemys < 2805)
             {
                 spawnRate = 0.1f;
-            }*/
+            }
         }
     }
 }

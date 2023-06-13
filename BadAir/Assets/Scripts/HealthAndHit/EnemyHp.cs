@@ -41,12 +41,12 @@ public class EnemyHp : MonoBehaviour
         if (RandomSpawn.provarka == 20)
         {
             RandomSpawn.provarka += 1;
-            health = 10;
+            health = 12;
         }
-        if (RandomSpawn.provarka == 30)
+        if (RandomSpawn.provarka == 35)
         {
             RandomSpawn.provarka += 1;
-            health = 12;
+            health = 28;
         }
 
         float healthRatio = (float)health / 12;
