@@ -11,18 +11,13 @@ public class ShieldSpawn : MonoBehaviour
         {
             anim = GetComponent<Animator>();
             anim.enabled = true;
-            SetAnimFloat("Next", 3f);
-            SetAnimFloat("Back", 1f);
+            anim.SetFloat("Next", 3);
+            anim.SetFloat("Back", 1);
         }
         if (HealthSystem.shield == 0)
         {
-            SetAnimFloat("Next", 1f);
-            SetAnimFloat("Back", 3f);
+            anim.SetFloat("Next", 1);
+            anim.SetFloat("Back", 3);
         }
-    }
-
-    void SetAnimFloat(string paramName, float value)
-    {
-        anim.SetFloat(paramName, value);
     }
 }

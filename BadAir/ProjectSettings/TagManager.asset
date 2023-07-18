@@ -15,6 +15,7 @@ TagManager:
   - Shield
   - ShieldTag
   - BustBullet
+  - BustBullet2
   layers:
   - Default
   - TransparentFX

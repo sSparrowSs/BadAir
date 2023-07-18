@@ -4,10 +4,11 @@ using UnityEngine;
 
 public class HealthSystem : MonoBehaviour
 {
-    public static int health, shield, AirHealth, Bullet;
-    public GameObject Heart1, Heart2, Heart3, Shield, ShieldPlayer;
+    public static int health, shield, AirHealth, Bullet, Bullet2;
+    public GameObject Heart1, Heart2, Heart3, Shield;
     void Start()
     {
+        Bullet2 = 0;
         Bullet = 0;
         AirHealth = 1;
         health = 3;
@@ -16,7 +17,6 @@ public class HealthSystem : MonoBehaviour
         Heart3.SetActive(true);
         shield = 0;
         Shield.SetActive(false);
-        ShieldPlayer.SetActive(false);
     }
 
     void Update()
@@ -29,12 +29,10 @@ public class HealthSystem : MonoBehaviour
                 Destroy(playerObject);
                 break;
             case 0:
-                // ShieldPlayer.SetActive(false);
                 Shield.SetActive(false);
                 AirHealth = 1;
                 break;
             case 1:
-                //ShieldPlayer.SetActive(true);
                 Shield.SetActive(true);
                 AirHealth = 2;
                 break;
@@ -85,6 +83,12 @@ public class HealthSystem : MonoBehaviour
         if (other.gameObject.tag == "BustBullet")
         {
             Bullet = 1;
+            Destroy(other.gameObject);
+        }
+
+        if (other.gameObject.tag == "BustBullet2")
+        {
+            Bullet2 = 1;
             Destroy(other.gameObject);
         }
 

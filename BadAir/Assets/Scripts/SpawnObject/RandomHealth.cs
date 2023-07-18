@@ -8,16 +8,17 @@ public class RandomHealth : MonoBehaviour
     private GameObject obj;
     float RandX;
     Vector3 whereToSpawn;
-    [SerializeField]
-    public static float spawnRate = 40f;
-    float nextSpawn = 30f;
+    private int tTime = 0;
+    public static float spawnRate = 600f;
+    float nextSpawn = 0f;
 
 
     void Update()
     {
-        if (Time.time > nextSpawn && HealthSystem.health < 3)
+        tTime += 1;
+        if (tTime > nextSpawn && HealthSystem.health < 3)
         {
-            nextSpawn = Time.time + spawnRate;
+            nextSpawn = tTime + spawnRate;
             RandX = Random.Range(-2.1f, 2.1f);
             whereToSpawn = new Vector3(RandX, transform.position.y, transform.position.z);
             Instantiate(obj, whereToSpawn, Quaternion.identity);

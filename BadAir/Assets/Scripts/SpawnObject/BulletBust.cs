@@ -8,21 +8,22 @@ public class BulletBust : MonoBehaviour
     private GameObject obj;
     float RandX;
     Vector3 whereToSpawn;
-    [SerializeField]
-    public static float spawnRate = 35f;
-    float nextSpawn = 35f;
+    private int tTime = 0;
+    public static float spawnRate = 120f;
+    float nextSpawn = 2400f;
     private int prov = 0;
 
 
     void Update()
     {
-        if (Time.time > nextSpawn && prov == 0)
+        tTime += 1;
+        if (tTime > nextSpawn && prov == 0 && HealthSystem.Bullet == 0)
         {
             prov = 1;
-            nextSpawn = Time.time + spawnRate;
+            nextSpawn = tTime + spawnRate;
             RandX = Random.Range(-2.1f, 2.1f);
             whereToSpawn = new Vector3(RandX, transform.position.y, transform.position.z);
             Instantiate(obj, whereToSpawn, Quaternion.identity);
-        }
+        } else prov = 0;
     }
 }
