@@ -11,9 +11,11 @@ public class Weapon : MonoBehaviour
     public Transform shotpos3;
     public Transform shotpos4;
     public Transform shotpos5;
+    public Transform shotpos6;
     public GameObject Bullet;
     public GameObject Bullet1;
     public GameObject Bullet2;
+    public GameObject Rocket;
     private float time = 0;
 
     void OnMouseDrag()
@@ -25,6 +27,7 @@ public class Weapon : MonoBehaviour
             {
                 Instantiate(Bullet, shotpos.position, Quaternion.identity);
                 Instantiate(Bullet, shotpos1.position, Quaternion.identity);
+                Instantiate(Rocket, shotpos6.position, Quaternion.identity);
                 time = 0;
                 if (HealthSystem.Bullet == 1)
                 {
