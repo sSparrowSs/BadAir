@@ -29,8 +29,6 @@ public class RandomSpawn : MonoBehaviour
             if (provarka == 15)
             {
                 spawnRate -= 1f;
-                provarka = 1;
-                provarka = 0;
             }
 
             /*if (EnemyCount.enemys > 1200 && EnemyCount.enemys < 1205)

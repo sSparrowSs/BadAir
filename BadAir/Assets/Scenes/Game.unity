@@ -867,11 +867,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10.01
+      value: -16.82
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 10.06
+      value: 10.01
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -907,7 +907,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_Name
-      value: Bullet
+      value: Bullet1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_TagString
@@ -2105,11 +2105,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10.249994
+      value: -17.059994
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 11.179995
+      value: 11.129994
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2145,7 +2145,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_Name
-      value: Bullet (2)
+      value: Bullet1.2
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_TagString
@@ -4623,8 +4623,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8502caa612dc91a4586e2805c085cfe4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  health: 6
-  FullHealth: 0
   lowHealthColor: {r: 0.11, g: 0.38, b: 0.67, a: 1}
   highHealthColor: {r: 0.69, g: 0, b: 0.16, a: 1}
 --- !u!114 &1561038872
@@ -6122,11 +6120,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -9.899994
+      value: -16.709993
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 11.179995
+      value: 11.129994
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6162,7 +6160,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_Name
-      value: Bullet (1)
+      value: Bullet1.1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3265dbe96ac67d64cb3fe77f5480058f, type: 3}
       propertyPath: m_TagString

@@ -9,7 +9,7 @@ public class BulletBust : MonoBehaviour
     float RandX;
     Vector3 whereToSpawn;
     private int tTime = 0;
-    public static float spawnRate = 120f;
+    public static float spawnRate = 1500f;
     float nextSpawn = 2400f;
     private int prov = 0;
 
